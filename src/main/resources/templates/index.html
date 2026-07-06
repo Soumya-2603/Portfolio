@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Soumya Sahu | Portfolio</title>
+
+<link rel="stylesheet" th:href="@{/style.css}">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<div class="logo">Soumya Sahu</div>
+
+<ul class="nav-links">
+<li><a href="/">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#internship">Internship</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#Projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="/login">Admin</a></li>
+</ul>
+<button id="theme-toggle" class="theme-toggle">🌙</button>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+
+<img th:src="@{/images/passport.jpeg}" class="profile-photo">
+
+
+
+<h1 class="fade-in">Backend Developer</h1>
+
+<p class="fade-in-delay">
+Java | Spring Boot | MySQL | REST API
+</p>
+
+<button class="contact-btn">Hire Me</button>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section">
+
+<h2>About Me</h2>
+
+<p>
+Passionate Java Backend Developer with hands-on experience in building REST APIs using Spring Boot. Skilled in MySQL, Git, and modern development practices. Focused on writing clean, scalable, and maintainable code.
+</p>
+<!-- INTERNSHIP SECTION -->
+<section id="internship" class="section">
+
+<h2>Internships</h2>
+
+<div class="internship-container">
+
+<!-- Internship 1 -->
+<div class="internship-card">
+
+<div class="internship-header">
+
+<div class="company-logo">
+🏢
+</div>
+
+<div>
+
+<h3>Java J2EE Trainee Developer (Intern)</h3>
+
+<p class="company-name">Thundercube Pvt. Ltd., Pune</p>
+
+<p class="duration">June 2025 – December 2025</p>
+
+</div>
+
+</div>
+
+<div class="internship-body">
+
+<ul>
+
+<li>Completed 6-month Industrial Training in Java J2EE</li>
+
+<li>Contributed to development of FEASTO web application</li>
+
+<li>Implemented backend logic using Core Java and J2EE</li>
+
+<li>Worked on client–server architecture</li>
+
+<li>Understood backend request-response flow</li>
+
+</ul>
+
+</div>
+
+</div>
+
+
+<!-- Internship 2 -->
+<div class="internship-card">
+
+<div class="internship-header">
+
+<div class="company-logo">
+💻
+</div>
+
+<div>
+
+<h3>Java Backend Developer Intern</h3>
+
+<p class="company-name">Cognifyz Technologies</p>
+
+<p class="duration">Jan 2026 – Feb 2026</p>
+
+</div>
+
+</div>
+
+<div class="internship-body">
+
+<ul>
+
+<li>Developed REST APIs using Java and Spring Boot</li>
+
+<li>Implemented CRUD operations using MySQL</li>
+
+<li>Worked with MVC architecture</li>
+
+<li>Built backend modules for web application</li>
+
+<li>Improved debugging and backend development skills</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- SKILLS SECTION -->
+<!-- TECHNICAL SKILLS SECTION -->
+<section id="skills" class="section">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills-grid">
+
+<!-- Programming Languages -->
+<div class="skill-category">
+<h3>Programming Languages</h3>
+
+<div class="skill">
+<span>Java / J2EE</span>
+<div class="progress">
+<div class="progress-bar" data-progress="90"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>JavaScript</span>
+<div class="progress">
+<div class="progress-bar" data-progress="80"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>C / C++</span>
+<div class="progress">
+<div class="progress-bar" data-progress="70"></div>
+</div>
+</div>
+
+</div>
+
+<!-- Frameworks -->
+<div class="skill-category">
+<h3>Frameworks & Libraries</h3>
+
+<div class="skill">
+<span>Spring Boot</span>
+<div class="progress">
+<div class="progress-bar" data-progress="85"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Hibernate</span>
+<div class="progress">
+<div class="progress-bar" data-progress="80"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>ReactJS</span>
+<div class="progress">
+<div class="progress-bar" data-progress="75"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Angular</span>
+<div class="progress">
+<div class="progress-bar" data-progress="70"></div>
+</div>
+</div>
+
+</div>
+
+<!-- Web Technologies -->
+<div class="skill-category">
+<h3>Web Technologies</h3>
+
+<div class="skill">
+<span>HTML</span>
+<div class="progress">
+<div class="progress-bar" data-progress="90"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>CSS</span>
+<div class="progress">
+<div class="progress-bar" data-progress="85"></div>
+</div>
+</div>
+
+</div>
+
+<!-- Database -->
+<div class="skill-category">
+<h3>Database</h3>
+
+<div class="skill">
+<span>MySQL</span>
+<div class="progress">
+<div class="progress-bar" data-progress="85"></div>
+</div>
+</div>
+
+</div>
+
+<!-- Tools -->
+<div class="skill-category">
+<h3>Tools</h3>
+
+<div class="skill">
+<span>GitHub</span>
+<div class="progress">
+<div class="progress-bar" data-progress="85"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Eclipse</span>
+<div class="progress">
+<div class="progress-bar" data-progress="90"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>VS Code</span>
+<div class="progress">
+<div class="progress-bar" data-progress="90"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Postman</span>
+<div class="progress">
+<div class="progress-bar" data-progress="85"></div>
+</div>
+</div>
+
+</div>
+
+<!-- Concepts -->
+<div class="skill-category">
+<h3>Concepts</h3>
+
+<div class="skill">
+<span>OOP</span>
+<div class="progress">
+<div class="progress-bar" data-progress="90"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Data Structures & Algorithms</span>
+<div class="progress">
+<div class="progress-bar" data-progress="75"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>DBMS</span>
+<div class="progress">
+<div class="progress-bar" data-progress="85"></div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section">
+
+<h2>Projects</h2>
+
+<div class="projects-container">
+
+<!-- FULL STACK PROJECT 1 -->
+<div class="project-card">
+
+<h3>SAMSTRACK API – Attendance Management REST API</h3>
+
+<p class="project-type">Full Stack Backend Project</p>
+
+<ul>
+<li>Automated attendance tracking using RESTful APIs</li>
+<li>Ensured data accuracy using validation and database integration</li>
+<li>Integrated backend services with educational systems</li>
+<li>Improved workflow efficiency for administrators and faculty</li>
+</ul>
+
+<p class="tech-used">
+Tech Stack: Java, Spring Boot, Hibernate, MySQL, Maven
+</p>
+
+</div>
+
+
+<!-- FULL STACK PROJECT 2 -->
+<div class="project-card">
+
+<h3>FEASTO Platform – Backend Architecture & System Flow</h3>
+
+<p class="project-type">Backend System Design Project</p>
+
+<ul>
+<li>Designed backend architecture and system workflow</li>
+<li>Defined user roles and backend process flow</li>
+<li>Implemented real-world backend request-response logic</li>
+<li>Documented internal backend operations</li>
+</ul>
+
+<p class="tech-used">
+Tech Stack: Java, J2EE, Servlets, JSP
+</p>
+
+</div>
+
+
+<!-- FRONTEND PROJECT -->
+<div class="project-card">
+
+<h3>ResumeAnalyzer Pro – AI Powered ATS & Skill Gap Analyzer</h3>
+
+<p class="project-type">Frontend + AI Integration Project</p>
+
+<ul>
+<li>Developed ATS resume analysis interface</li>
+<li>Analyzed skill gaps and resume matching</li>
+<li>Created clean and responsive frontend UI</li>
+<li>Improved resume evaluation experience</li>
+</ul>
+
+<p class="tech-used">
+Tech Stack: HTML, CSS, JavaScript
+</p>
+
+</div>
+
+
+<!-- JAVA PROJECT -->
+<div class="project-card">
+
+<h3>Java Utility Projects Collection</h3>
+
+<p class="project-type">Core Java Projects</p>
+
+<ul>
+<li>Palindrome Checker Application</li>
+<li>Random Password Generator</li>
+<li>File Encryption and Decryption Tool</li>
+<li>Tic Tac Toe Game (Console Based)</li>
+<li>Temperature Converter Application</li>
+</ul>
+
+<p class="tech-used">
+Tech Stack: Core Java, OOP Concepts
+</p>
+
+</div>
+
+
+<!-- PORTFOLIO PROJECT -->
+<div class="project-card">
+
+<h3>Personal Portfolio Website</h3>
+
+<p class="project-type">Full Stack Web Application</p>
+
+<ul>
+<li>Developed secure portfolio using Spring Boot</li>
+<li>Implemented contact form with database storage</li>
+<li>Created admin panel with authentication</li>
+<li>Designed responsive and modern UI</li>
+</ul>
+
+<p class="tech-used">
+Tech Stack: Spring Boot, Thymeleaf, MySQL, HTML, CSS
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ACHIEVEMENTS SECTION -->
+<section id="achievements" class="section">
+
+<h2 class="section-title">Professional Highlights</h2>
+
+<div class="stats-container">
+
+<div class="stat-card">
+<h1 class="counter" data-target="8">0</h1>
+<p>Completed Projects</p>
+</div>
+
+<div class="stat-card">
+<h1 class="counter" data-target="2">0</h1>
+<p>Professional Internships</p>
+</div>
+
+<div class="stat-card">
+<h1 class="counter" data-target="6">0</h1>
+<p>Months of Experience</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section">
+
+<h2>Contact Me</h2>
+
+<form method="post" action="/contact">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+<!-- MY CONTACT DETAILS -->
+<div class="my-contact-details">
+
+<h3>Or reach me directly:</h3>
+
+<p>📞 Phone: +91 8602678113</p>
+
+<p>📧 Email: soumyasahu897@gmail.com</p>
+
+<p>
+🔗 LinkedIn:
+<a href="https://www.linkedin.com/in/soumya-sahu-42813a33a"
+target="_blank">
+linkedin.com/in/soumya-sahu-42813a33a
+</a>
+</p>
+
+</div>
+
+</section>
+
+</section>
+
+
+
+<script th:src="@{/script.js}"></script>
+<footer class="footer">
+
+<p>© 2026 Soumya Sahu | Backend Developer</p>
+
+</footer>
+
+
+</body>
+</html>

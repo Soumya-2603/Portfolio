@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Messages</h2>
+
+<table border="1">
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Message</th>
+</tr>
+
+<tr th:each="m : ${messages}">
+<td th:text="${m.name}"></td>
+<td th:text="${m.email}"></td>
+<td th:text="${m.message}"></td>
+</tr>
+
+</table>
+
+<a href="/logout">Logout</a>
+
+</body>
+</html>
